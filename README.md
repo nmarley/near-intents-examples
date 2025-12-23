@@ -11,9 +11,7 @@ A comprehensive tutorial demonstrating cross-chain token swaps with [**NEAR Inte
 
 ## Prerequisites
 
-- [pnpm >= 8](https://pnpm.io/)
-- [Node.js >=16](https://nodejs.org/en)
-- [TypeScript](https://www.typescriptlang.org/)
+- [bun >= 1.3](https://bun.com/)
 - NEAR account with sufficient balance (~0.05 $NEAR)
 - 1-Click SDK JWT token -> [Request here](https://docs.google.com/forms/d/e/1FAIpQLSdrSrqSkKOMb_a8XhwF0f7N5xZ0Y5CYgyzxiAuoC2g4a2N68g/viewform) _(Optional)_
   - _(Although a JWT is not required, not using one will incur 0.1% fee on all swaps)_
@@ -24,7 +22,7 @@ A comprehensive tutorial demonstrating cross-chain token swaps with [**NEAR Inte
    ```bash
    git clone https://github.com/near-examples/near-intents-examples
    cd near-intents-examples
-   pnpm install
+   bun install
    ```
 
 2. **Environment Setup**
@@ -65,7 +63,7 @@ about each step. Some files also have configuration options for you to alter and
 ### Step 1: Get Available Tokens
 
 ```bash
-pnpm getTokens
+bun getTokens
 ```
 Runs logic found in [1-get-tokens.ts](./1click-example/1-get-tokens.ts):
 - Fetches all supported tokens across different blockchains
@@ -76,7 +74,7 @@ Runs logic found in [1-get-tokens.ts](./1click-example/1-get-tokens.ts):
 ### Step 2: Get Quote
 
 ```bash
-pnpm getQuote
+bun getQuote
 ```
 Runs logic found in [2-get-quote.ts](./1click-example/2-get-quote.ts):
 - Retrieves swap quotes with pricing and fees
@@ -86,7 +84,7 @@ Runs logic found in [2-get-quote.ts](./1click-example/2-get-quote.ts):
 ### Step 3: Send Deposit
 
 ```bash
-pnpm sendDeposit
+bun sendDeposit
 ```
 Runs logic found in [3-send-deposit.ts](./1click-example/3-send-deposit.ts):
 - Sends $NEAR tokens to the generated deposit address
@@ -96,7 +94,7 @@ Runs logic found in [3-send-deposit.ts](./1click-example/3-send-deposit.ts):
 ### Step 4: Check Status
 
 ```bash
-pnpm checkStatus
+bun checkStatus
 ```
 Runs logic found in [4-check-status.ts](./1click-example/4-check-status.ts):
 - Monitors swap execution status
@@ -106,7 +104,7 @@ Runs logic found in [4-check-status.ts](./1click-example/4-check-status.ts):
 ### Step 5: Full Swap (Complete Flow)
 
 ```bash
-pnpm fullSwap
+bun fullSwap
 ```
 Runs logic found in [5-full-swap.ts](./1click-example/5-full-swap.ts):
 - Combines steps 2-4 into one seamless process
